@@ -3,4 +3,4 @@ Table of Contents
 * Setting Options
 * Choosing Bots
 * Live Streams
-* References
+* [References](https://github.com/WrithemTwine/TwineChatBot/wiki/References)
