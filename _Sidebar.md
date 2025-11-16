@@ -1,5 +1,5 @@
 Table of Contents
-* Choosing SQL Database Version
+* [Choosing SQL Database Version](https://github.com/WrithemTwine/TwineChatBot/wiki/Choosing-SQL-Database-Version)
 * Getting Started - Bots Tab
    * Available Bots
        * Twitch
