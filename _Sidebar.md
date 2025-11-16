@@ -1,6 +1,48 @@
 Table of Contents
-* Getting Started
-* Setting Options
-* Choosing Bots
-* Live Streams
+* Choosing SQL Database Version
+* Getting Started - Bots Tab
+   * Available Bots
+       * Twitch
+       * Application Service
+   * Choosing Accounts
+   * Twitch Credentials
+   * Manual Access Tokens
+   * Auth Code Token
+* Setting Options - Options Tab
+   * Theme
+   * Streamer Bot
+   * Twitch
+   * Database
+* Database - Data Tab
+   * Overview
+   * Adjusting Records
+   * Webhooks - Discord
+* Logs
+* GitHub Tab
+
+Features:
+* Stream Stats
+* Commands
+* Clips
+* Currency
+   * Adding New Currency
+   * Currency Game(s)
+* Media Overlay Server
+   * Setup
+   * Overlay Alerts
+* MultiLive Monitor
+
 * [References](https://github.com/WrithemTwine/TwineChatBot/wiki/References)
+
+
+
+
+
+
+
+
+
+
+
+
+
