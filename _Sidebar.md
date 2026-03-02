@@ -13,7 +13,7 @@ Table of Contents
 * Setting Options - Options Tab
    * [Theme](https://github.com/WrithemTwine/TwineChatBot/wiki/Options_ThemeTab)
    * Streamer Bot
-   * Twitch
+   * [Twitch](https://github.com/WrithemTwine/TwineChatBot/wiki/Options_Twitch)
    * [Database](https://github.com/WrithemTwine/TwineChatBot/wiki/Options_Database)
 * Database - Data Tab
    * Overview
