@@ -14,7 +14,7 @@ Table of Contents
    * [Theme](https://github.com/WrithemTwine/TwineChatBot/wiki/Options_ThemeTab)
    * Streamer Bot
    * Twitch
-   * Database
+   * [Database](https://github.com/WrithemTwine/TwineChatBot/wiki/Options_Database)
 * Database - Data Tab
    * Overview
    * Adjusting Records
