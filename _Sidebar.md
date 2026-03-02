@@ -11,7 +11,7 @@ Table of Contents
    * Manual Access Tokens
    * Auth Code Token
 * Setting Options - Options Tab
-   * Theme
+   * [Theme](https://github.com/WrithemTwine/TwineChatBot/wiki/Options_ThemeTab)
    * Streamer Bot
    * Twitch
    * Database
